@@ -14,8 +14,10 @@ A userscript for `moodle.innopolis.university` courses page that adds inline cou
 ## Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. Create a new userscript and paste `stable_release.js`.
-3. Open `https://moodle.innopolis.university/my/courses.php`.
+2. Open the [Moodle Course Hub installation link](https://raw.githubusercontent.com/Ultrad00d/moodle-hub/main/script/moodle-hub.user.js).
+3. Click **Install** in the Tampermonkey prompt.
+
+Done!
 
 ## Updates
 

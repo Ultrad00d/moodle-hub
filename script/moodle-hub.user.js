@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Moodle Course Hub
 // @namespace    https://github.com/Ultrad00d/moodle-hub
-// @version      1.2.0
+// @version      1.0.0
 // @description  Moodle quality of life update.
 // @author       Ultrad00d
 // @license      MIT
