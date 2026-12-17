@@ -22,3 +22,7 @@ Done!
 ## Updates
 
 Tampermonkey will periodically check for new versions and notify you when updates are available.
+
+## AI Disclosure
+
+This project was created entirely by AI. Its development, testing, and improvements were guided by a human.
